@@ -1,19 +1,88 @@
-# Visual prototype gallery
+# Prototype gallery
 
-**Status:** awaiting the first Codex Cloud prototype. This page is the mobile-first entry point.
+The plots and numbers are illustrative. Each comparison stacks Minimalist, Sci-Brain and Calmly in that order.
 
-Codex must replace this placeholder with a self-contained GitHub Markdown gallery after it creates and renders the three 18-slide decks. Every image should use a relative path so it renders in GitHub's mobile app.
+## Minimalist
 
-## Expected deliverables
+[PDF](minimalist/deck.pdf) · [Contact sheet](minimalist/contact-sheet.png)
 
-- [Minimalist Academic](minimalist/) — 18 PNGs and a compiled PDF.
-- [Sci-Brain](sci-brain/) — 18 PNGs and a compiled PDF.
-- [Calmly](calmly/) — 18 PNGs and a compiled PDF.
-- [Side-by-side comparisons](comparison/) — 18 images, one for each identical slide type.
-- Three contact sheets, one per variant.
+## Sci-Brain
 
-## Review checklist
+[PDF](sci-brain/deck.pdf) · [Contact sheet](sci-brain/contact-sheet.png)
 
-Check equation readability, dense derivations, code highlighting, authentic neural network diagrams, scientific chart axes and legends, figure captions and citations, data tables, and consistency at mobile preview scale.
+## Calmly
 
-**Design approval comes before implementing a permanent template/package.**
+[PDF](calmly/deck.pdf) · [Contact sheet](calmly/contact-sheet.png)
+
+## 1. Title page
+
+![Title page comparison](comparison/slide-1.png)
+
+## 2. Motivation
+
+![Motivation comparison](comparison/slide-2.png)
+
+## 3. Definitions
+
+![Definitions comparison](comparison/slide-3.png)
+
+## 4. Derivation
+
+![Derivation comparison](comparison/slide-4.png)
+
+## 5. Theorem and proof
+
+![Theorem and proof comparison](comparison/slide-5.png)
+
+## 6. Neural network
+
+![Neural network comparison](comparison/slide-6.png)
+
+## 7. LSTM
+
+![LSTM comparison](comparison/slide-7.png)
+
+## 8. Architecture comparison
+
+![Architecture comparison comparison](comparison/slide-8.png)
+
+## 9. Learning curves
+
+![Learning curves comparison](comparison/slide-9.png)
+
+## 10. Multi-panel figures
+
+![Multi-panel figures comparison](comparison/slide-10.png)
+
+## 11. Results table
+
+![Results table comparison](comparison/slide-11.png)
+
+## 12. Python code
+
+![Python code comparison](comparison/slide-12.png)
+
+## 13. Algorithm
+
+![Algorithm comparison](comparison/slide-13.png)
+
+## 14. Methodology
+
+![Methodology comparison](comparison/slide-14.png)
+
+## 15. Literature
+
+![Literature comparison](comparison/slide-15.png)
+
+## 16. Conclusions
+
+![Conclusions comparison](comparison/slide-16.png)
+
+## 17. References
+
+![References comparison](comparison/slide-17.png)
+
+## 18. Appendix
+
+![Appendix comparison](comparison/slide-18.png)
+
